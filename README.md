@@ -69,7 +69,8 @@ static std::unordered_map<int, std::unordered_map<int, double>> Generate_nodal_m
     return _nodal_matrix;
 }
 ```
+*Note: Following further development, the full codebase was migrated to a private repository.*
 
-// TODO:
+
 
 ![image](https://github.com/DamianKJKujawski/Electronics/assets/160174331/ab041ef9-1881-44cb-9b89-021ac249767e)
